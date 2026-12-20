@@ -165,11 +165,19 @@ DIVIDE(
 ---
 
 ## Repository Structure
-
+```
 ├── data_cleaning_and_eda.py     # Python cleaning, validation and EDA
 ├── analysis.sql                 # PostgreSQL star schema and analytical queries
 ├── Supply Chain Dashboard.pbix  # Power BI dashboard
 └── README.md
+```
+
+## How to Run
+
+1. **Get the data:** download the DataCo Smart Supply Chain Dataset from Kaggle (the raw file is not included in this repo).
+2. **Clean the data:** run `data_cleaning_and_eda.py` to produce the cleaned CSV.
+3. **Database setup:** load the cleaned CSV into a PostgreSQL staging table, then run `analysis.sql` to build the dimension tables, `fact_orders` and the analytical queries.
+4. **Dashboard:** open `Supply Chain Dashboard.pbix` in Power BI Desktop and update the PostgreSQL connection settings to refresh the visuals.
 ```
 
 ---
@@ -178,7 +186,7 @@ DIVIDE(
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/NischalDanavandi/Supply-Chain-Logistics-Analytics.git
+   https://github.com/NischalDanavandi/Supply_Chain_Analytics.git.
    ```
 2. **Clean Data:** Run the Jupyter Notebook in `/notebooks` to generate clean CSV files.
 3. **Database Setup:** Load cleaned CSVs into PostgreSQL and run scripts in `/sql` in sequence (`staging` → `dimensions` → `fact_orders` → `queries`).
