@@ -182,18 +182,6 @@ DIVIDE(
 
 ---
 
-## How to Run
-
-1. **Clone the repository:**
-   ```bash
-   https://github.com/NischalDanavandi/Supply_Chain_Analytics.git.
-   ```
-2. **Clean Data:** Run the Jupyter Notebook in `/notebooks` to generate clean CSV files.
-3. **Database Setup:** Load cleaned CSVs into PostgreSQL and run scripts in `/sql` in sequence (`staging` → `dimensions` → `fact_orders` → `queries`).
-4. **Dashboarding:** Open `/powerbi/dashboard.pbix` in Power BI Desktop and update the PostgreSQL connection settings to refresh visuals.
-
----
-
 ## Author
 
 **Nischal Danavandi**  
