@@ -180,7 +180,6 @@ DIVIDE(
 4. **Dashboard:** open `Supply Chain Dashboard.pbix` in Power BI Desktop and update the PostgreSQL connection settings to refresh the visuals.
 ```
 
----
 ```
 ## Author
 
