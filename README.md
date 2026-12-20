@@ -166,11 +166,9 @@ DIVIDE(
 
 ## Repository Structure
 
-```text
-├── data/         # Raw and cleaned CSV datasets
-├── notebooks/    # Python notebooks for data cleaning & EDA
-├── sql/          # Schema creation, dimension population, and analytics queries
-├── powerbi/      # Power BI dashboard files (.pbix) and previews
+├── data_cleaning_and_eda.py     # Python cleaning, validation and EDA
+├── analysis.sql                 # PostgreSQL star schema and analytical queries
+├── Supply Chain Dashboard.pbix  # Power BI dashboard
 └── README.md
 ```
 
