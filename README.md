@@ -179,7 +179,7 @@ DIVIDE(
 3. **Database setup:** load the cleaned CSV into a PostgreSQL staging table, then run `analysis.sql` to build the dimension tables, `fact_orders` and the analytical queries.
 4. **Dashboard:** open `Supply Chain Dashboard.pbix` in Power BI Desktop and update the PostgreSQL connection settings to refresh the visuals.
 
-```
+
 ## Author
 
 **Nischal Danavandi**  
